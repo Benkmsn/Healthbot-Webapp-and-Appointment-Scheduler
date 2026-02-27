@@ -1,0 +1,49 @@
+# Sensitive Configuration & API Keys
+api_key.txt
+settings.php
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+vendor/
+composer.phar
+composer.lock
+node_modules/
+
+# Database files
+chatapp.db
+*.sql.backup
+*.sql.gz
+
+# Generated/Uploaded files
+speech/output/*.wav
+speech/input/*.txt
+home/profile/images/*
+!home/profile/images/.gitkeep
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+error.log
+access.log
+
+# Temporary & Cache files
+*.tmp
+*.temp
+*.cache
+
+# System files
+Thumbs.db
+desktop.ini
+
+# Backup files
+*.bak
+*.backup
