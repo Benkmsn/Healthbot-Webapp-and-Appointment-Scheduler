@@ -1,4 +1,4 @@
-# UPSA Health Chatbot & Appointment System
+# Health Chatbot & Appointment System
 
 <div align="center">
 
@@ -271,13 +271,6 @@ upsahealthbotapp/
 
 This project is open source and available under the [MIT License](LICENSE).
 
----
-
-## 👨‍💻 Author
-
-**Benjamin Kusiemsem**  
-- GitHub: [@Benkmsn](https://github.com/Benkmsn)
-- Project Repository: [Healthbot-Webapp-and-Appointment-Scheduler](https://github.com/Benkmsn/Healthbot-Webapp-and-Appointment-Scheduler)
 
 ---
 
