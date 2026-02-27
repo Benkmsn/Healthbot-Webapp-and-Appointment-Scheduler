@@ -6,7 +6,7 @@
 
 **An AI-powered healthcare consultation chatbot integrated with a comprehensive doctor appointment scheduling system**
 
-[Features](#features) • [Tech Stack](#tech-stack) • [Installation](#installation) • [Usage](#usage) • [Project Structure](#project-structure) • [Academic Context](#academic-context)
+[Features](#features) • [Tech Stack](#tech-stack) • [Installation](#installation) • [Usage](#usage) • [Project Structure](#project-structure)
 
 </div>
 
@@ -209,52 +209,6 @@ upsahealthbotapp/
 ```
 
 ---
-
-## 🎓 Academic Context
-
-**Course**: Web Development / Software Engineering Project  
-**Institution**: University of Professional Studies, Accra (UPSA)  
-**Year**: 2023-2024  
-
-### Learning Objectives Achieved
-
-✅ **API Integration**: Implementing third-party REST APIs (OpenAI)  
-✅ **Database Design**: Normalized relational database with foreign keys  
-✅ **Authentication**: Secure user login with password hashing  
-✅ **Session Management**: Maintaining user state across requests  
-✅ **MVC Pattern**: Separation of concerns in application architecture  
-✅ **Security**: Input sanitization, prepared statements, CSRF consideration  
-✅ **Responsive Design**: Mobile-friendly user interface  
-
-### Key Challenges Solved
-
-1. **Real-time Streaming**: Implemented Server-Sent Events for live AI responses
-2. **Conversation Context**: Maintaining chat history for contextual responses
-3. **Role-Based Access**: Three-tier permission system (Admin/Doctor/Patient)
-4. **File Uploads**: Secure profile picture upload with validation
-
----
-
-## 🔒 Security Features
-
-- **Password Hashing**: Using PHP's `password_hash()` with bcrypt
-- **Prepared Statements**: Preventing SQL injection attacks
-- **Input Sanitization**: Filtering user inputs with `filter_var()`
-- **Session Security**: Server-side session management
-- **API Key Protection**: Environment-based configuration (not in version control)
-
----
-
-## ⚠️ Known Limitations
-
-- **Demo Credentials**: Default passwords should be changed for production
-- **Rate Limiting**: No API rate limiting implemented
-- **Error Handling**: Limited error messaging for better UX
-- **Mobile Optimization**: Some UI elements need mobile refinement
-- **Testing**: Manual testing only; no automated test suite
-
----
-
 ## 🔮 Future Enhancements
 
 - [ ] Add email notifications for appointments
@@ -267,11 +221,6 @@ upsahealthbotapp/
 
 ---
 
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
-
 ---
 
 ## 🙏 Acknowledgments
@@ -282,8 +231,3 @@ This project is open source and available under the [MIT License](LICENSE).
 - Bootstrap & Font Awesome communities
 
 ---
-
-
----
-
-**⭐ If you found this project helpful, please consider giving it a star!**
